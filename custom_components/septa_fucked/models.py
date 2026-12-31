@@ -5,11 +5,13 @@ class TransitStatus(BaseModel):
     status: str
     summary: str
 
+class Modes(BaseModels):
+    rr: TransitStatus
+    bus: TransitStatus
+
+
 class StatusResponse(BaseModel):
-    status: {
-        rr: TransitStatus
-        bus: TransitStatus
-    }
+    status: Modes
     summary: str
     summary_bus: str
     summary_rr: str

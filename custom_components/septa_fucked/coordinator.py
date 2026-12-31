@@ -15,7 +15,7 @@ _LOGGER = logging.getLogger(__name__)
 
 async def async_fetch_status(session: ClientSession) -> StatusResponse:
     """Fetch the status and check that it has the expected shape."""
-    async with session.get(f"API_BASE{status}", timeout=ClientTimeout(total=10)) as resp:
+    async with session.get(f"{API_BASE}status", timeout=ClientTimeout(total=10)) as resp:
         resp.raise_for_status()
         data = await resp.json()
     return StatusResponse.model_validate(data)
