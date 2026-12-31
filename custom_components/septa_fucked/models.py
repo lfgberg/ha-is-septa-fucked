@@ -5,7 +5,7 @@ class TransitStatus(BaseModel):
     status: str
     summary: str
 
-class Modes(BaseModels):
+class Modes(BaseModel):
     rr: TransitStatus
     bus: TransitStatus
 

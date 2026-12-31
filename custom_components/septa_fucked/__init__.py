@@ -4,6 +4,7 @@ from homeassistant.core import HomeAssistant
 
 from .coordinator import SeptaCoordinator
 
+PLATFORMS = [Platform.SENSOR]
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     coordinator = SeptaCoordinator(hass, entry)
