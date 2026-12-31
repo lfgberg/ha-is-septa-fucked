@@ -1,0 +1,6 @@
+{
+  "config": {
+    "step": {"user": {"title": "SEPTA Status", "description": "Add SEPTA status, checked once a minute."}},
+    "error": {"cannot_connect": "Could not get a valid response from the API."}
+  }
+}
